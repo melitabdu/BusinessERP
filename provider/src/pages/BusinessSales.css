@@ -1,0 +1,148 @@
+/* ===== SALES DASHBOARD ===== */
+.sales-dashboard {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+  background: #f7f9fc;
+}
+
+/* Headings */
+.sales-dashboard h2 {
+  margin-bottom: 10px;
+  font-size: 26px;
+  color: #1f2937;
+}
+
+.sales-dashboard h4 {
+  margin-top: 25px;
+  margin-bottom: 10px;
+  color: #374151;
+}
+
+/* Cards */
+.card {
+  background: #ffffff;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+/* Inputs */
+input, select {
+  padding: 10px;
+  margin: 5px 0;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+}
+
+input:focus, select:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+/* Rows */
+.row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.row b {
+  min-width: 140px;
+}
+
+/* Stock list */
+.stock-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffff;
+  padding: 10px 12px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+}
+
+/* Buttons */
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  padding: 8px 14px;
+}
+
+.btn-primary {
+  background: #2563eb;
+  color: white;
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+  font-size: 16px;
+}
+
+.btn-primary:hover {
+  background: #1d4ed8;
+}
+
+.btn-secondary {
+  background: #e5e7eb;
+  color: #111827;
+  margin-bottom: 10px;
+}
+
+.btn-add {
+  background: #10b981;
+  color: white;
+}
+
+.btn-add:hover {
+  background: #059669;
+}
+
+/* Summary */
+.summary {
+  background: #111827;
+  color: #f9fafb;
+  padding: 15px;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+.summary p {
+  margin: 5px 0;
+}
+
+.summary b {
+  font-size: 16px;
+}
+
+/* Messages */
+.sales-dashboard p {
+  margin-top: 5px;
+}
+
+.sales-dashboard p:has(❌) {
+  color: #dc2626;
+}
+
+.sales-dashboard p:has(✅) {
+  color: #16a34a;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .stock-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+}
